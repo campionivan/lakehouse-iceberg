@@ -1,2 +1,4 @@
 .venv/
 warehouse_spark/
+.vscode
+.DS_Store
