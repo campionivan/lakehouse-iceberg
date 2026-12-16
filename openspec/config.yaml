@@ -1,5 +1,16 @@
 schema: spec-driven
 
+context: |
+  O projeto deve usar Python a partir de .venv, PySpark 3.5.3 e Apache Iceberg 1.7.1
+  com org.apache.iceberg:iceberg-spark-runtime-3.5_2.12:1.7.1.
+  O catálogo padrão deve ser local, usando org.apache.iceberg.spark.SparkCatalog,
+  tipo hadoop, apontando para o caminho absoluto de warehouse_spark/.
+  A arquitetura de dados é Medalhão, com os namespaces bronze, silver e gold.
+  Os dados brutos ficam em data/raw/.
+  É proibida a edição, cópia, movimentação ou remoção manual de qualquer arquivo
+  dentro de warehouse_spark/; leituras e escritas devem passar pelo Spark/Iceberg.
+  Scripts e testes devem usar o interpretador de .venv.
+
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
 # Include constraints an agent cannot infer by reading the code.
