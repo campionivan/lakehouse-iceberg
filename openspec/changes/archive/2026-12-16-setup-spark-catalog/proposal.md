@@ -2,9 +2,7 @@
 
 ## Objetivo
 
-Preparar o ambiente local do lakehouse com PySpark 3.5.3, Iceberg 1.7.1 e um
-catálogo Hadoop chamado `local`, garantindo os namespaces da arquitetura
-Medalhão e uma sessão Spark reutilizável.
+Preparar o ambiente local do lakehouse com PySpark 3.5.3, Iceberg 1.7.1 e um catálogo Hadoop chamado `local`, garantindo os namespaces da arquitetura Medalhão e uma sessão Spark reutilizável.
 
 ## Escopo
 
