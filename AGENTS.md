@@ -45,3 +45,7 @@ Registro da resposta entregue pela IA para aquele prompt.
 ```
 
 O registro deve ser criado junto com a etapa correspondente e não deve omitir decisões técnicas relevantes.
+
+## MODELO UTILIZADO
+
+Informe qual foi o modelo utilizado para gerar a resposta ao prompt.
